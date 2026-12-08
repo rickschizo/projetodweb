@@ -3,42 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Detalhes do Jogo — STEAM Classic</title>
+  <title>Detalhes do Jogo — TEKNO GAMES</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-  <!-- CABEÇALHO GLOBAL CONSISTENTE -->
   <header class="cabecalho-principal">
-  <div class="barra-superior-valve">
+  <div class="barra-superior-tekno">
     <div class="container-largura flex-entre">
-
       <a href="index.html" class="logo-tekno">
         TEKNO <span>GAMES</span>
       </a>
-
       <div class="links-utilitarios">
         <a href="jogos.html">OBTER JOGOS</a>
-        <a href="jogo.html">DESTAQUE</a>
         <a href="carrinho.html">MEU CARRINHO</a>
       </div>
-
     </div>
   </div>
-
-    <div class="barra-navegacao-steam">
+    <div class="barra-navegacao-tekno">
       <div class="container-largura flex-entre-centro">
         <div class="bloco-marca">
-          <!-- INSERIR IMAGEM AQUI -->
-
-          <p class="slogan-steam">Distribuição digital de jogos clássicos e comunidade gamer.</p>
+          <p class="slogan-tekno">Distribuição digital de jogos clássicos e comunidade gamer.</p>
         </div>
-
         <nav class="menu-principal" aria-label="Navegação Principal">
           <ul>
             <li><a href="index.html">Início</a></li>
             <li><a href="jogos.html">Catálogo de Jogos</a></li>
-            <li>
               <a href="carrinho.html" class="link-carrinho-menu">
                 Carrinho (<span id="contador-carrinho">0</span>)
               </a>
@@ -48,126 +37,52 @@
       </div>
     </div>
   </header>
-
-  <!-- CONTEÚDO PRINCIPAL DA PÁGINA MODELO DE JOGO -->
   <main class="container-largura conteudo-pagina">
-    <!-- Trilha de navegação (Breadcrumb real entre páginas) -->
     <nav class="trilha-navegacao" aria-label="Caminho da Página">
       <a href="index.html">Início</a> &raquo;
       <a href="jogos.html">Catálogo de Jogos</a> &raquo;
       <span id="jogo-breadcrumb">Half-Life 2 (Edição Bronze)</span>
     </nav>
-
-    <!-- FICHA PRINCIPAL DO JOGO -->
     <article class="painel-claro ficha-detalhe-jogo">
       <div class="grade-ficha-jogo">
-
-        <!-- Coluna Esquerda: Capa Principal e Galeria de Capturas -->
         <div class="coluna-midia-jogo">
-          <!-- INSERIR IMAGEM AQUI -->
-          <div id="jogo-espaco-capa" class="espaco-imagem espaco-capa-detalhe">
-            [ ESPAÇO PARA IMAGEM: Capa Oficial Half-Life 2 - 300x400px ]
-          </div>
-
-          <div class="galeria-miniaturas-jogo">
-            <!-- INSERIR IMAGEM AQUI -->
-            <div class="espaco-imagem espaco-screenshot">
-              [ ESPAÇO PARA IMAGEM: Screenshot 1 - 140x90px ]
-            </div>
-            <!-- INSERIR IMAGEM AQUI -->
-            <div class="espaco-imagem espaco-screenshot">
-              [ ESPAÇO PARA IMAGEM: Screenshot 2 - 140x90px ]
-            </div>
-            <!-- INSERIR IMAGEM AQUI -->
-            <div class="espaco-imagem espaco-screenshot">
-              [ ESPAÇO PARA IMAGEM: Screenshot 3 - 140x90px ]
-            </div>
-          </div>
+          <div id="jogo-espaco-capa" class="espaco-imagem espaco-capa-detalhe"></div>
         </div>
-
-        <!-- Coluna Direita: Informações, Preço e Compra -->
         <div class="coluna-dados-jogo">
           <span id="jogo-categoria" class="etiqueta-secao">FPS / Ação</span>
           <h1 id="jogo-titulo">Half-Life 2 (Edição Bronze)</h1>
           <p id="jogo-meta" class="meta-desenvolvedora">
             Desenvolvedora: Valve Corporation | Lançamento: 2004
           </p>
-
           <div class="box-compra-jogo">
             <div>
               <span class="label-preco">Valor da Licença Digital:</span>
               <p id="jogo-preco" class="preco-grande">R$ 49,90</p>
             </div>
             <div class="grupo-botoes-compra">
-              <button type="button" id="btn-comprar-detalhe" class="btn-steam-primario btn-adicionar-carrinho" data-id="1">
+              <button type="button" id="btn-comprar-detalhe" class="btn-tekno-primario btn-adicionar-carrinho" data-id="1">
                 Adicionar ao Carrinho
               </button>
-              <a href="carrinho.html" class="btn-steam-secundario">Ver Carrinho</a>
+              <a href="carrinho.html" class="btn-tekno-secundario">Ver Carrinho</a>
             </div>
           </div>
-
           <div class="bloco-descricao-jogo">
             <h2>Sobre este Jogo</h2>
             <p id="jogo-descricao">
               1998. HALF-LIFE causa um impacto sem precedentes na indústria de jogos ao combinar ação intensa com narrativa contínua e imersiva. Em Half-Life 2, o jogador reassume o papel do cientista Gordon Freeman em uma Terra tomada pela aliança alienígena Combine, utilizando física avançada e a icônica Gravity Gun.
             </p>
           </div>
-
-          <div class="bloco-recursos-jogo">
-            <h2>Destaques e Recursos Inclusos</h2>
-            <ul id="jogo-lista-recursos" class="lista-recursos-padrao">
-              <li>Campanha completa de Half-Life 2</li>
-              <li>Counter-Strike: Source incluso no pacote</li>
-              <li>Atualizações automáticas via plataforma Steam</li>
-              <li>Suporte completo a conquistas e servidores dedicados</li>
-            </ul>
-          </div>
         </div>
-
       </div>
     </article>
-
-    <!-- SEÇÃO INFERIOR: REQUISITOS DO SISTEMA E OUTROS TÍTULOS -->
-    <div class="grade-inferior-detalhe">
-      <section class="painel-escuro">
-        <h2 class="titulo-painel-dourado">Requisitos Mínimos de Sistema</h2>
-        <ul class="lista-requisitos">
-          <li><strong>Sistema Operacional:</strong> Windows XP / Vista / 7 / 10 / 11</li>
-          <li><strong>Processador:</strong> 1.7 GHz ou superior</li>
-          <li><strong>Memória RAM:</strong> 512 MB RAM (1 GB recomendado)</li>
-          <li><strong>Placa de Vídeo:</strong> Compatível com DirectX 8.1 / 9.0</li>
-          <li><strong>Armazenamento:</strong> 4.5 GB de espaço disponível</li>
-        </ul>
-      </section>
-
-      <section class="painel-escuro">
-        <h2 class="titulo-painel-dourado">Alternar Modelo para Outro Título</h2>
-        <p class="texto-apoio-lateral">
-          Esta página serve como modelo dinâmico para todos os jogos cadastrados. Teste carregar outro título:
-        </p>
-        <ul class="lista-links-laterais">
-          <li><a href="jogo.html?id=1">Carregar: Half-Life 2 (Edição Bronze)</a></li>
-          <li><a href="jogo.html?id=2">Carregar: Counter-Strike: Condition Zero</a></li>
-          <li><a href="jogo.html?id=3">Carregar: Valve Premiere Pack</a></li>
-          <li><a href="jogo.html?id=4">Carregar: Counter-Strike 1.6 Anthology</a></li>
-        </ul>
-      </section>
-    </div>
   </main>
-
-  <!-- RODAPÉ GLOBAL CONSISTENTE -->
   <footer class="rodape-principal">
     <div class="container-largura flex-entre-centro rodape-conteudo">
       <div class="rodape-esquerda">
-        <!-- INSERIR IMAGEM AQUI -->
-        <div class="espaco-imagem espaco-logo-valve">
-          [ ESPAÇO PARA IMAGEM: Logo VALVE Rodapé - 90x26px ]
-        </div>
         <p class="texto-copyright">
-          &copy; 2026 Valve Corporation. Todos os direitos reservados. Steam e o logotipo Steam são marcas registradas.
+          &copy; 2026 TEKNO GAMES. Todos os direitos reservados.
         </p>
       </div>
-
       <div class="rodape-direita">
         <nav class="links-rodape" aria-label="Links do Rodapé">
           <a href="index.html">Início</a>
@@ -175,23 +90,9 @@
           <a href="jogo.html">Jogo em Destaque</a>
           <a href="carrinho.html">Carrinho</a>
         </nav>
-        <div class="selos-pagamento">
-          <!-- INSERIR IMAGEM AQUI -->
-          <div class="espaco-imagem espaco-selo-pagamento">
-            [ ESPAÇO PARA IMAGEM: Bandeira Cartão 1 - 48x30px ]
-          </div>
-          <!-- INSERIR IMAGEM AQUI -->
-          <div class="espaco-imagem espaco-selo-pagamento">
-            [ ESPAÇO PARA IMAGEM: Bandeira Cartão 2 - 48x30px ]
-          </div>
-        </div>
       </div>
     </div>
   </footer>
-
-  <!-- NOTIFICAÇÃO VISUAL AO ADICIONAR ITEM -->
-  <div id="toast-notificacao" class="toast-notificacao" role="status" aria-live="polite"></div>
-
   <script src="js/script.js"></script>
 </body>
 </html>

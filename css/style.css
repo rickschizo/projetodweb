@@ -1,88 +1,121 @@
-:root { --cor-fundo-oliva: #4c5844; --cor-painel-escuro: #3e4637; --cor-painel-mais-escuro: #2b3226; --cor-barra-preta: #000; --cor-painel-claro: #f4f5f2; --cor-borda-clara: #899680; --cor-borda-escura: #242a1f; --cor-texto-claro: #e6ece2; --cor-texto-suave: #b9c4b1; --cor-texto-escuro: #22261f; --cor-dourado-destaque: #c4b550; --cor-verde-preco: #3b6e22; --cor-btn-primario: #5a6a4f; --cor-btn-primario-hover: #6c7f5f; --fonte-principal: "Tahoma", "Verdana", "Segoe UI", sans-serif; --fonte-mono: "Consolas", "Courier New", monospace }
-* { box-sizing: border-box; margin: 0; padding: 0 }
-body { display: flex; flex-direction: column; min-height: 100vh; background: var(--cor-fundo-oliva); color: var(--cor-texto-claro); font: 14px/1.5 var(--fonte-principal) }
-a { color: inherit; text-decoration: none }
-ul { list-style: none }
-.container-largura { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 16px }
-.flex-entre, .flex-entre-centro { display: flex; justify-content: space-between; align-items: center }
-.flex-entre-centro { gap: 16px }
-.cabecalho-principal { border-bottom: 2px solid var(--cor-borda-escura) }
-.barra-superior-tekno { padding: 6px 0; background: var(--cor-barra-preta); border-bottom: 1px solid #2b2b2b }
-.logo-tekno { display: inline-flex; align-items: center; gap: 7px; color: var(--cor-texto-claro); font: 900 19px "Arial Black", Tahoma, sans-serif; letter-spacing: 1px; white-space: nowrap; text-transform: uppercase }
-.logo-tekno span { color: var(--cor-dourado-destaque) }
-.links-utilitarios { display: flex; gap: 18px; color: #b7b7b7; font-size: 11px; letter-spacing: .6px }
-.links-utilitarios a:hover { color: #fff }
-.barra-navegacao-tekno { padding: 14px 0; background: var(--cor-painel-escuro) }
-.bloco-marca { display: flex; align-items: center; gap: 14px }
-.slogan-tekno { max-width: 240px; color: var(--cor-texto-suave); font-size: 12px }
-.menu-principal ul { display: flex; flex-wrap: wrap; gap: 6px }
-.menu-principal a, .btn-tekno-primario, .btn-tekno-secundario { display: inline-block; padding: 8px 14px; border-top: 1px solid var(--cor-borda-clara); border-left: 1px solid var(--cor-borda-clara); border-right: 1px solid var(--cor-borda-escura); border-bottom: 1px solid var(--cor-borda-escura); font-size: 12px; font-weight: bold; text-align: center; cursor: pointer }
-.menu-principal a { background: var(--cor-painel-mais-escuro); color: var(--cor-texto-claro); text-transform: uppercase; letter-spacing: .4px; transition: background-color .15s ease }
-.menu-principal a:hover { background: var(--cor-btn-primario); color: #fff }
-.menu-principal a.ativo { background: var(--cor-dourado-destaque); color: #1a1f16; border-color: #e6da8a #5c5420 #5c5420 #e6da8a }
-.btn-tekno-primario { background: var(--cor-btn-primario); color: #fff }
-.btn-tekno-primario:hover { background: var(--cor-btn-primario-hover) }
-.btn-tekno-secundario { background: var(--cor-painel-mais-escuro); color: var(--cor-texto-claro) }
-.btn-tekno-secundario:hover { background: #3a4433 }
-.conteudo-pagina { flex: 1; padding-top: 20px; padding-bottom: 32px }
-.grade-principal-home { display: grid; gap: 18px }
-.coluna-central { display: flex; flex-direction: column }
-.coluna-central { gap: 18px }
-.painel-claro { padding: 18px; border: 1px solid var(--cor-borda-escura); background: var(--cor-painel-claro); color: var(--cor-texto-escuro) }
-.etiqueta-secao { display: inline-block; margin-bottom: 10px; padding-bottom: 3px; color: #54614b; border-bottom: 1px solid #c3c9be; font-size: 11px; font-weight: bold; text-transform: uppercase; letter-spacing: .8px }
-.espaco-imagem { overflow: hidden }
-.espaco-banner-hero { width: 100%; height: 360px }
-.espaco-banner-hero img { display: block; width: 100%; height: 100%; object-fit: cover }
-.corpo-hero { display: grid; grid-template-columns: 1.4fr 1fr; gap: 20px; align-items: center }
-.coluna-info-hero h1 { margin-bottom: 4px; color: #1b2017; font-size: 24px }
-.subtitulo-hero { margin-bottom: 14px; color: #4c5446; font-size: 13px }
-.lista-pacotes-hero { display: flex; flex-direction: column; gap: 8px; margin-bottom: 14px }
-.lista-pacotes-hero li { display: flex; justify-content: space-between; align-items: center; padding: 8px 10px; background: #e4e7e0; border: 1px solid #c2c8bc }
-.info-pacote { display: flex; gap: 12px; align-items: baseline }
-.info-pacote strong { color: #1f241b; font-size: 14px }
-.info-pacote span { color: var(--cor-verde-preco); font-size: 15px; font-weight: bold }
-.link-detalhes-destaque { color: #36472c; font-size: 12px; font-weight: bold; text-decoration: underline }
-.grade-ofertas-dupla { display: grid; grid-template-columns: 1fr 1fr; gap: 18px }
-.corpo-oferta { display: flex; justify-content: space-between; gap: 12px }
-.texto-oferta h2 { margin-bottom: 4px; font-size: 16px }
-.preco-destaque { margin-bottom: 8px; color: var(--cor-verde-preco); font-size: 20px; font-weight: bold }
-.resumo-oferta { margin-bottom: 12px; color: #444b3f; font-size: 12px }
-.botoes-oferta { display: flex; flex-direction: column; gap: 6px }
-.espaco-personagem-oferta { width: 200px; min-width: 200px; height: 230px }
-.espaco-personagem-oferta img { display: block; width: 100%; height: 100%; object-fit: cover }
-.rodape-principal { margin-top: auto; padding: 18px 0; background: var(--cor-painel-escuro); border-top: 2px solid var(--cor-borda-escura) }
-.rodape-conteudo { display: flex; justify-content: space-between; align-items: center }
-.rodape-esquerda { display: flex; align-items: center; gap: 14px }
-.texto-copyright { max-width: 440px; color: var(--cor-texto-suave); font-size: 11px }
-.rodape-direita { display: flex; flex-direction: column; align-items: flex-end; gap: 8px }
-.links-rodape { display: flex; gap: 14px; font-size: 12px }
-.links-rodape a:hover { color: var(--cor-dourado-destaque); text-decoration: underline }
-.toast-notificacao { position: fixed; right: 20px; bottom: 20px; z-index: 999; padding: 12px 18px; background: var(--cor-painel-mais-escuro); color: #fff; border: 2px solid var(--cor-dourado-destaque); font-size: 13px; font-weight: bold; opacity: 0; pointer-events: none; transform: translateY(12px); transition: opacity .2s ease, transform .2s ease }
-.toast-notificacao.visivel { opacity: 1; transform: translateY(0) }
-@media (max-width: 900px) {
-.flex-entre-centro { flex-direction: column; align-items: flex-start }
-.rodape-direita { align-items: flex-start }
-.corpo-hero, .grade-ofertas-dupla { grid-template-columns: 1fr }
-}
-@media (max-width: 620px) {
-.corpo-hero, .grade-ofertas-dupla { grid-template-columns: 1fr }
-.corpo-oferta { flex-wrap: wrap }
-.espaco-personagem-oferta { width: 100%; height: 240px }
-.espaco-banner-hero { height: 220px }
-.rodape-conteudo { flex-direction: column; align-items: flex-start; gap: 12px }
-.links-rodape { flex-wrap: wrap }
-.links-utilitarios { flex-wrap: wrap }
-}
-.painel-escuro { padding: 18px; border: 1px solid var(--cor-borda-escura); background: var(--cor-painel-escuro) }
-.cabecalho-catalogo { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 18px }
-.titulo-painel-dourado { color: var(--cor-dourado-destaque); font-size: 22px }
-.texto-apoio-lateral { max-width: 440px; color: var(--cor-texto-suave); font-size: 12px }
-.barra-filtros-catalogo { display: flex; flex-wrap: wrap; gap: 12px }
-.grupo-campo { display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: bold }
-.grupo-campo input, .grupo-campo select { min-width: 230px; padding: 8px 10px; background: var(--cor-painel-mais-escuro); color: var(--cor-texto-claro); border: 1px solid var(--cor-borda-clara); font: 12px var(--fonte-principal) }
-.grade-catalogo-jogos { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px }
-.grade-catalogo-jogos > * { padding: 14px; border: 1px solid var(--cor-borda-escura); background: var(--cor-painel-claro); color: var(--cor-texto-escuro) }
-.grade-catalogo-jogos img { display: block; width: 100%; height: 180px; object-fit: cover; margin-bottom: 10px }
-@media (max-width: 620px) {
-.barra-filtros-catalogo, .grupo-campo, .grupo-campo input, .grupo-campo select { width: 100%; min-width: 0 }
-}
+:root{--cor-fundo-oliva:#4c5844;--cor-painel-escuro:#3e4637;--cor-painel-mais-escuro:#2b3226;--cor-barra-preta:#000;--cor-painel-claro:#f4f5f2;--cor-borda-clara:#899680;--cor-borda-escura:#242a1f;--cor-texto-claro:#e6ece2;--cor-texto-suave:#b9c4b1;--cor-texto-escuro:#22261f;--cor-dourado-destaque:#c4b550;--cor-verde-preco:#3b6e22;--cor-btn-primario:#5a6a4f;--cor-btn-primario-hover:#6c7f5f;--fonte-principal:"Tahoma","Verdana","Segoe UI",sans-serif;--fonte-mono:"Consolas","Courier New",monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{display:flex;flex-direction:column;min-height:100vh;background:var(--cor-fundo-oliva);color:var(--cor-texto-claro);font:14px/1.5 var(--fonte-principal)}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container-largura{width:100%;max-width:1200px;margin:0 auto;padding:0 16px}
+.flex-entre,.flex-entre-centro{display:flex;justify-content:space-between;align-items:center}
+.flex-entre-centro{gap:16px}
+.conteudo-pagina{flex:1;padding:20px 0 32px}
+.cabecalho-principal{border-bottom:2px solid var(--cor-borda-escura)}
+.barra-superior-tekno{padding:6px 0;background:var(--cor-barra-preta);border-bottom:1px solid #2b2b2b}
+.logo-tekno{display:inline-flex;align-items:center;gap:7px;color:var(--cor-texto-claro);font:900 19px "Arial Black",Tahoma,sans-serif;letter-spacing:1px;white-space:nowrap;text-transform:uppercase}
+.logo-tekno span{color:var(--cor-dourado-destaque)}
+.links-utilitarios{display:flex;gap:18px;color:#b7b7b7;font-size:11px;letter-spacing:.6px}
+.links-utilitarios a:hover{color:#fff}
+.barra-navegacao-tekno{padding:14px 0;background:var(--cor-painel-escuro)}
+.bloco-marca{display:flex;align-items:center;gap:14px}
+.slogan-tekno{max-width:240px;color:var(--cor-texto-suave);font-size:12px}
+.menu-principal ul{display:flex;flex-wrap:wrap;gap:6px}
+.menu-principal a,.btn-tekno-primario,.btn-tekno-secundario{display:inline-block;padding:8px 14px;border:1px solid var(--cor-borda-escura);border-top-color:var(--cor-borda-clara);border-left-color:var(--cor-borda-clara);font-size:12px;font-weight:bold;text-align:center;cursor:pointer}
+.menu-principal a{background:var(--cor-painel-mais-escuro);color:var(--cor-texto-claro);text-transform:uppercase;letter-spacing:.4px}
+.menu-principal a:hover{background:var(--cor-btn-primario);color:#fff}
+.menu-principal a.ativo{background:var(--cor-dourado-destaque);color:#1a1f16;border-color:#e6da8a #5c5420 #5c5420 #e6da8a}
+.btn-tekno-primario{background:var(--cor-btn-primario);color:#fff}
+.btn-tekno-primario:hover{background:var(--cor-btn-primario-hover)}
+.btn-tekno-secundario{background:var(--cor-painel-mais-escuro);color:var(--cor-texto-claro)}
+.btn-tekno-secundario:hover{background:#3a4433}
+.painel-claro{padding:18px;border:1px solid var(--cor-borda-escura);background:var(--cor-painel-claro);color:var(--cor-texto-escuro)}
+.painel-escuro{padding:18px;border:1px solid var(--cor-borda-escura);background:var(--cor-painel-escuro)}
+.titulo-painel-dourado{color:var(--cor-dourado-destaque);font-size:22px}
+.texto-apoio-lateral{max-width:440px;color:var(--cor-texto-suave);font-size:12px}
+.etiqueta-secao{display:inline-block;margin-bottom:10px;padding-bottom:3px;color:#54614b;border-bottom:1px solid #c3c9be;font-size:11px;font-weight:bold;text-transform:uppercase;letter-spacing:.8px}
+.espaco-imagem{overflow:hidden}
+.grade-principal-home{display:grid;gap:18px}
+.coluna-central{display:flex;flex-direction:column;gap:18px}
+.espaco-banner-hero{width:100%;height:360px}
+.espaco-banner-hero img,.espaco-personagem-oferta img{display:block;width:100%;height:100%;object-fit:cover}
+.corpo-hero{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;align-items:center}
+.coluna-info-hero h1{margin-bottom:4px;color:#1b2017;font-size:24px}
+.subtitulo-hero{margin-bottom:14px;color:#4c5446;font-size:13px}
+.lista-pacotes-hero{display:flex;flex-direction:column;gap:8px;margin-bottom:14px}
+.lista-pacotes-hero li{display:flex;justify-content:space-between;align-items:center;padding:8px 10px;background:#e4e7e0;border:1px solid #c2c8bc}
+.info-pacote{display:flex;gap:12px;align-items:baseline}
+.info-pacote strong{color:#1f241b;font-size:14px}
+.info-pacote span{color:var(--cor-verde-preco);font-size:15px;font-weight:bold}
+.link-detalhes-destaque{color:#36472c;font-size:12px;font-weight:bold;text-decoration:underline}
+.grade-ofertas-dupla{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.corpo-oferta{display:flex;justify-content:space-between;gap:12px}
+.texto-oferta h2{margin-bottom:4px;font-size:16px}
+.preco-destaque{margin-bottom:8px;color:var(--cor-verde-preco);font-size:20px;font-weight:bold}
+.resumo-oferta{margin-bottom:12px;color:#444b3f;font-size:12px}
+.botoes-oferta{display:flex;flex-direction:column;gap:6px}
+.espaco-personagem-oferta{width:200px;min-width:200px;height:230px}
+.barra-filtros-catalogo{display:flex;flex-wrap:wrap;gap:12px}
+.cabecalho-catalogo{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:18px}
+.grupo-campo{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:bold}
+.grupo-campo input,.grupo-campo select{min-width:230px;padding:8px 10px;background:var(--cor-painel-mais-escuro);color:var(--cor-texto-claro);border:1px solid var(--cor-borda-clara);font:12px var(--fonte-principal)}
+.grade-catalogo-jogos{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.grade-catalogo-jogos>*{padding:14px;border:1px solid var(--cor-borda-escura);background:var(--cor-painel-claro);color:var(--cor-texto-escuro)}
+.grade-catalogo-jogos img{display:block;width:100%;height:180px;object-fit:cover;margin-bottom:10px}
+.card-jogo-catalogo h2{margin-bottom:5px;font-size:16px}
+.meta-card-jogo{margin-bottom:8px;color:#626b5d;font-size:11px}
+.descricao-curta-jogo{margin-bottom:12px;color:#444b3f;font-size:12px}
+.rodape-card-jogo{display:flex;flex-direction:column;align-items:stretch;gap:10px}
+.preco-card-catalogo{color:var(--cor-verde-preco);font-size:17px;font-weight:bold}
+.acoes-card-catalogo{display:flex;flex-direction:row;flex-wrap:nowrap;gap:6px;width:100%}
+.acoes-card-catalogo button,.acoes-card-catalogo a{flex:1;min-width:0;white-space:nowrap;padding:8px 6px;font-size:11px}
+.trilha-navegacao{margin-bottom:16px;color:var(--cor-texto-suave);font-size:11px}
+.trilha-navegacao a:hover{color:var(--cor-dourado-destaque);text-decoration:underline}
+.grade-ficha-jogo{display:grid;grid-template-columns:1fr 1.2fr;gap:24px}
+.espaco-capa-detalhe{width:100%;min-height:280px}
+.espaco-capa-detalhe img{display:block;width:100%;height:100%;object-fit:cover}
+.coluna-dados-jogo h1{margin-bottom:8px;font-size:24px}
+.meta-desenvolvedora{margin-bottom:18px;color:#626b5d;font-size:12px}
+.box-compra-jogo{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;margin:18px 0;padding:16px;background:#e4e7e0;border:1px solid #c2c8bc}
+.label-preco{color:#54614b;font-size:11px}
+.preco-grande{color:var(--cor-verde-preco);font-size:24px;font-weight:bold}
+.grupo-botoes-compra{display:flex;flex-wrap:wrap;gap:8px}
+.bloco-descricao-jogo h2{margin-bottom:8px;font-size:17px}
+.bloco-descricao-jogo p{color:#444b3f;font-size:13px}
+.grade-carrinho{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start}
+.painel-itens-carrinho{padding:0;overflow:hidden}
+.item-carrinho-linha{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:16px;border-bottom:1px solid #d5d9d0;background:var(--cor-painel-claro)}
+.item-carrinho-linha:last-child{border-bottom:0}
+.item-carrinho-info{display:flex;align-items:center;gap:14px;min-width:0}
+.espaco-thumb-carrinho{flex:0 0 124px;width:124px;height:78px;overflow:hidden;border:1px solid #aab2a2}
+.espaco-thumb-carrinho img{display:block;width:100%;height:100%;object-fit:cover}
+.item-carrinho-linha h3{margin-bottom:4px;color:var(--cor-texto-escuro);font-size:14px}
+.item-carrinho-linha h3 a:hover{color:#526647;text-decoration:underline}
+.item-carrinho-categoria{margin-bottom:7px;color:#626b5d;font-size:11px}
+.item-carrinho-info strong{color:#34482c;font-size:12px}
+.controles-quantidade{display:flex;flex:0 0 auto;align-items:center;gap:6px;color:var(--cor-texto-escuro)}
+.btn-qtd{width:29px;height:29px;border:1px solid var(--cor-borda-clara);background:#e4e8df;color:#263021;font-size:17px;cursor:pointer}
+.btn-qtd:hover{background:#d2dacb}
+.controles-quantidade span{min-width:24px;text-align:center}
+.btn-remover-item{margin-left:7px;padding:7px 9px;border:1px solid #b9aaa5;background:#eee9e6;color:#81443c;font:bold 10px var(--fonte-principal);cursor:pointer}
+.btn-remover-item:hover{background:#e5d8d3}
+.carrinho-vazio-aviso{padding:42px 20px;text-align:center}
+.carrinho-vazio-aviso h2{margin-bottom:7px;color:#30392b;font-size:18px}
+.carrinho-vazio-aviso p{margin-bottom:18px;color:#626b5d;font-size:12px}
+.resumo-pedido-carrinho{position:sticky;top:16px;padding:19px}
+.linha-resumo{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid rgba(185,196,177,.2);color:var(--cor-texto-suave);font-size:11px}
+.linha-resumo strong{color:var(--cor-texto-claro);font-size:12px}
+.divisor-resumo{margin:12px 0;border:0;border-top:1px solid #69765d}
+.linha-total{align-items:center;border:0;font-size:13px}
+.linha-total strong{color:var(--cor-dourado-destaque);font-size:20px}
+.acoes-resumo-carrinho{display:grid;gap:8px;margin-top:16px}
+.acoes-resumo-carrinho button{width:100%}
+.mensagem-checkout{margin-top:13px;padding:11px;border:1px solid #91a27d;background:#e4eadc;color:#31452b;font-size:11px}
+.mensagem-checkout[hidden]{display:none}
+.rodape-principal{margin-top:auto;padding:18px 0;background:var(--cor-painel-escuro);border-top:2px solid var(--cor-borda-escura)}
+.rodape-conteudo{display:flex;justify-content:space-between;align-items:center}
+.rodape-esquerda{display:flex;align-items:center;gap:14px}
+.texto-copyright{max-width:440px;color:var(--cor-texto-suave);font-size:11px}
+.rodape-direita{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.links-rodape{display:flex;gap:14px;font-size:12px}
+.links-rodape a:hover{color:var(--cor-dourado-destaque);text-decoration:underline}
+.toast-notificacao{position:fixed;right:20px;bottom:20px;z-index:999;padding:12px 18px;background:var(--cor-painel-mais-escuro);color:#fff;border:2px solid var(--cor-dourado-destaque);font-size:13px;font-weight:bold;opacity:0;pointer-events:none;transform:translateY(12px);transition:.2s ease}
+.toast-notificacao.visivel{opacity:1;transform:translateY(0)}
+@media(max-width:900px){.flex-entre-centro{flex-direction:column;align-items:flex-start}.rodape-direita{align-items:flex-start}.corpo-hero,.grade-ofertas-dupla,.grade-ficha-jogo{grid-template-columns:1fr}.grade-carrinho{grid-template-columns:1fr}.resumo-pedido-carrinho{position:static}}
+@media(max-width:620px){.corpo-oferta{flex-wrap:wrap}.espaco-personagem-oferta{width:100%;height:240px}.espaco-banner-hero{height:220px}.rodape-conteudo{flex-direction:column;align-items:flex-start;gap:12px}.links-rodape,.links-utilitarios{flex-wrap:wrap}.barra-filtros-catalogo,.grupo-campo,.grupo-campo input,.grupo-campo select{width:100%;min-width:0}.item-carrinho-linha{flex-direction:column;align-items:flex-start}.item-carrinho-info{width:100%}.controles-quantidade{flex-wrap:wrap}}

@@ -3,42 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Carrinho de Compras — STEAM Classic</title>
+  <title>Carrinho de Compras — TEKNO GAMES</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-  <!-- CABEÇALHO GLOBAL CONSISTENTE -->
   <header class="cabecalho-principal">
-  <div class="barra-superior-valve">
-    <div class="container-largura flex-entre">
-
-      <a href="index.html" class="logo-tekno">
-        TEKNO <span>GAMES</span>
-      </a>
-
-      <div class="links-utilitarios">
-        <a href="jogos.html">OBTER JOGOS</a>
-        <a href="jogo.html">DESTAQUE</a>
-        <a href="carrinho.html">MEU CARRINHO</a>
+    <div class="barra-superior-tekno">
+      <div class="container-largura flex-entre">
+        <a href="index.html" class="logo-tekno">
+          TEKNO <span>GAMES</span>
+        </a>
+        <div class="links-utilitarios">
+          <a href="jogos.html">OBTER JOGOS</a>
+          <a href="carrinho.html">MEU CARRINHO</a>
+        </div>
       </div>
-
     </div>
-  </div>
-
-    <div class="barra-navegacao-steam">
+    <div class="barra-navegacao-tekno">
       <div class="container-largura flex-entre-centro">
         <div class="bloco-marca">
-          <!-- INSERIR IMAGEM AQUI -->
-          
-          <p class="slogan-steam">Distribuição digital de jogos clássicos e comunidade gamer.</p>
+          <p class="slogan-tekno">
+            Distribuição digital de jogos clássicos e comunidade gamer.
+          </p>
         </div>
-
         <nav class="menu-principal" aria-label="Navegação Principal">
           <ul>
             <li><a href="index.html">Início</a></li>
             <li><a href="jogos.html">Catálogo de Jogos</a></li>
-            <li><a href="jogo.html">Página do Jogo</a></li>
             <li>
               <a href="carrinho.html" class="link-carrinho-menu ativo" aria-current="page">
                 Carrinho (<span id="contador-carrinho">0</span>)
@@ -49,8 +40,6 @@
       </div>
     </div>
   </header>
-
-  <!-- CONTEÚDO PRINCIPAL DO CARRINHO -->
   <main class="container-largura conteudo-pagina">
     <section class="painel-escuro cabecalho-catalogo">
       <div>
@@ -59,69 +48,57 @@
           Revise os títulos selecionados antes de ativar as licenças digitais na sua conta.
         </p>
       </div>
-      <a href="jogos.html" class="btn-steam-secundario">« Continuar Comprando</a>
     </section>
-
     <div class="grade-carrinho">
-      <!-- LISTA DE ITENS DO CARRINHO (POPULADA PELO JS) -->
-      <section id="lista-itens-carrinho" class="painel-claro painel-itens-carrinho" aria-label="Itens no Carrinho">
-        <!-- Preenchido dinamicamente via js/script.js -->
+      <section
+        id="lista-itens-carrinho"
+        class="painel-claro painel-itens-carrinho"
+        aria-label="Itens no Carrinho">
       </section>
-
-      <!-- RESUMO FINANCEIRO DO PEDIDO -->
       <aside class="painel-escuro resumo-pedido-carrinho">
         <h2 class="titulo-painel-dourado">Resumo do Pedido</h2>
-
         <div class="linha-resumo">
           <span>Quantidade de itens:</span>
           <strong id="resumo-qtd-itens">0</strong>
         </div>
-
         <div class="linha-resumo">
           <span>Subtotal:</span>
           <strong id="resumo-subtotal">R$ 0,00</strong>
         </div>
-
         <div class="linha-resumo">
           <span>Taxa de entrega digital:</span>
           <strong>Grátis</strong>
         </div>
-
         <hr class="divisor-resumo">
-
         <div class="linha-resumo linha-total">
           <span>Total a Pagar:</span>
           <strong id="resumo-total">R$ 0,00</strong>
         </div>
-
         <div class="acoes-resumo-carrinho">
-          <button type="button" id="btn-finalizar-compra" class="btn-steam-primario btn-bloco">
+          <button
+            type="button"
+            id="btn-finalizar-compra"
+            class="btn-tekno-primario btn-adicionar-carrinho">
             Finalizar Compra
           </button>
-          <button type="button" id="btn-limpar-carrinho" class="btn-steam-secundario btn-bloco">
+          <button
+            type="button"
+            id="btn-limpar-carrinho"
+            class="btn-tekno-secundario">
             Esvaziar Carrinho
           </button>
         </div>
-
-        <!-- MENSAGEM DE CONFIRMAÇÃO DE PEDIDO -->
         <div id="mensagem-checkout" class="mensagem-checkout" hidden></div>
       </aside>
     </div>
   </main>
-
-  <!-- RODAPÉ GLOBAL CONSISTENTE -->
   <footer class="rodape-principal">
     <div class="container-largura flex-entre-centro rodape-conteudo">
       <div class="rodape-esquerda">
-        <!-- INSERIR IMAGEM AQUI -->
-        <div class="espaco-imagem espaco-logo-valve">
-          [ ESPAÇO PARA IMAGEM: Logo VALVE Rodapé - 90x26px ]
-        </div>
         <p class="texto-copyright">
-          &copy; 2026 Valve Corporation. Todos os direitos reservados. Steam e o logotipo Steam são marcas registradas.
+          &copy; 2026 TEKNO GAMES. Todos os direitos reservados.
         </p>
       </div>
-
       <div class="rodape-direita">
         <nav class="links-rodape" aria-label="Links do Rodapé">
           <a href="index.html">Início</a>
@@ -129,23 +106,9 @@
           <a href="jogo.html">Jogo em Destaque</a>
           <a href="carrinho.html">Carrinho</a>
         </nav>
-        <div class="selos-pagamento">
-          <!-- INSERIR IMAGEM AQUI -->
-          <div class="espaco-imagem espaco-selo-pagamento">
-            [ ESPAÇO PARA IMAGEM: Bandeira Cartão 1 - 48x30px ]
-          </div>
-          <!-- INSERIR IMAGEM AQUI -->
-          <div class="espaco-imagem espaco-selo-pagamento">
-            [ ESPAÇO PARA IMAGEM: Bandeira Cartão 2 - 48x30px ]
-          </div>
-        </div>
       </div>
     </div>
   </footer>
-
-  <!-- NOTIFICAÇÃO VISUAL -->
-  <div id="toast-notificacao" class="toast-notificacao" role="status" aria-live="polite"></div>
-
   <script src="js/script.js"></script>
 </body>
 </html>
