@@ -28,7 +28,7 @@ class Jogo {
   }
 }
 const catalogoJogos = [
-  new Jogo({id:1, titulo:"Half-Life 2 (Edição Bronze)", categoria:"FPS / Ação", preco:"R$ 49,90", ano:2004, desenvolvedor:"Valve Corporation", imagem:"imgs/half-life_2_img.jpg", descricao:"Assuma o papel do cientista Gordon Freeman em City 17, liderando a resistência humana contra a ocupação alienígena Combine com física avançada do motor Source."}),
+  new Jogo({id:1, titulo:"Half-Life 2 (Edição Bronze)", categoria:"FPS / Ação", preco:"R$ 49,90", ano:2004, desenvolvedor:"Valve Corporation", imagem:"imgs/Half-Life_2_img.jpg", descricao:"Assuma o papel do cientista Gordon Freeman em City 17, liderando a resistência humana contra a ocupação alienígena Combine com física avançada do motor Source."}),
   new Jogo({id:2, titulo:"Devil May Cry Pack", categoria:"Pacote Completo", preco:"R$ 14,95", ano:2001, desenvolvedor:"Capcom", imagem:"imgs/devilmaycry2.jpg", descricao:"Pacote contendo Devil May Cry 1, 2 e 3 oferecendo ação intensa, combates estilizados e a história do caçador de demônios Dante."}),
   new Jogo({id:3, titulo:"Call of Duty Modern Warfare pack", categoria:"Pacote Completo", preco:"R$ 79,90", ano:2007, desenvolvedor:"Activision", imagem:"imgs/mw3pack.jpg", descricao:"Pacote completo de Call of Duty: Modern Warfare, incluindo os jogos da série clássica, campanhas single-player e multiplayer."}),
   new Jogo({id:4, titulo:"Sally Face", categoria:"Aventura / Indie", preco:"R$ 29,90", ano:2016, desenvolvedor:"Portable Moose", imagem:"imgs/sallyface.jpg", descricao:"Aventure-se no mundo sombrio e misterioso de Sally Face, um jogo indie de aventura com puzzles desafiadores e horror psicológico."}),
